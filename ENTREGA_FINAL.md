@@ -18,9 +18,9 @@ Este diretório contém os artefatos finais para a avaliação da banca examinad
 
 **Sistema em Produção (Hospedagem):**
 - Site (Vercel): https://viagem-acompanhada.vercel.app
-- App Android (APK gerado pelo EAS Build): [Insira o link de download do APK]
+- App Android (APK gerado pelo EAS Build): https://expo.dev/artifacts/eas/n3vmBBpLETqzHgsT4AWnzIfASk9-rVM6fRU2GjfbxyE.apk
 
-**Apresentação final:** [Insira o link da apresentação do seminário]
+**Apresentação final:** https://canva.link/3rppv9t95uep9oq
 
 ### Credenciais de Acesso para a Banca
 
