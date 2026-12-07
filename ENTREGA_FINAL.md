@@ -31,7 +31,7 @@ Instruções Adicionais de Acesso: o sistema não possui validação em duas eta
 
 Garantam que os seguintes arquivos foram adicionados fisicamente a esta mesma pasta:
 
-[ ] Artigo Científico: Arquivo em formato PDF seguindo estritamente o template da SBC.
+[X] Artigo Científico: Arquivo em formato PDF seguindo estritamente o template da SBC.
 
 [ ] Evidências de Extensão/Validação: **Arquivo(s) de depoimento,** relatórios de testes com usuários ou métricas de produção.
 
