@@ -33,7 +33,7 @@ Garantam que os seguintes arquivos foram adicionados fisicamente a esta mesma pa
 
 [X] Artigo Científico: Arquivo em formato PDF seguindo estritamente o template da SBC.
 
-[ ] Evidências de Extensão/Validação: **Arquivo(s) de depoimento,** relatórios de testes com usuários ou métricas de produção.
+[X] Evidências de Extensão/Validação: **Arquivo(s) de depoimento,** relatórios de testes com usuários ou métricas de produção.
 
 ## 4. Informações Adicionais Importantes
 
