@@ -9,8 +9,6 @@ Este diretório contém os artefatos finais para a avaliação da banca examinad
 
 ## 2. Links Oficiais e Acesso Técnico
 
-Atenção: Certifiquem-se de que as URLs abaixo estão públicas ou acessíveis para os avaliadores.
-
 - Repositório no GitLab: https://gitlab.com/viajaai/viajaai
 - Sistema em Produção (Hospedagem): https://viagem-acompanhada.vercel.app (site) — App Android (APK): https://expo.dev/artifacts/eas/n3vmBBpLETqzHgsT4AWnzIfASk9-rVM6fRU2GjfbxyE.apk
 - Apresentação final: https://canva.link/3rppv9t95uep9oq
