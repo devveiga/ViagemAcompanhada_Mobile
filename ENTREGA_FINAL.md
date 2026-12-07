@@ -6,7 +6,7 @@ Este diretório contém os artefatos finais para a avaliação da banca examinad
 
 **Título do Projeto:** ViajAI – Planejamento e Acompanhamento de Viagens com Inteligência Artificial
 
-**Integrantes:** [Nome Completo Aluno 1, Nome Completo Aluno 2]
+**Integrantes:** Vitor Duarte Veiga, Arthur Xavier
 
 ## 2. Links Oficiais e Acesso Técnico
 
@@ -27,10 +27,10 @@ Este diretório contém os artefatos finais para a avaliação da banca examinad
 **Perfil Administrador / Gestor:** não se aplica. O sistema tem um único perfil de usuário (viajante). Não existe painel administrativo: cada usuário acessa apenas os próprios dados, por meio das políticas de Row Level Security (RLS) do banco.
 
 **Perfil Cliente / Usuário Comum:**
-- Usuário/E-mail: [Ex: banca@viajai.com]
-- Senha: [Ex: SenhaBanca2026]
+- Usuário/E-mail: banca@viajai.example
+- Senha: BancaViajAI2026!
 
-> Recomendação: essa conta já deve ter pelo menos uma viagem concluída com roteiro, gastos e fotos, para que a banca veja todas as telas (Dashboard, Histórico e Portfólio) sem precisar gerar conteúdo do zero.
+> Conta criada exclusivamente para a avaliação, com e-mail fictício (domínio reservado `.example`): não recebe e-mails e não está ligada a nenhum dado pessoal dos integrantes. Funciona tanto no site quanto no app.
 
 ### Instruções Adicionais de Acesso
 
